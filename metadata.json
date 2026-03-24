@@ -1,0 +1,5 @@
+{
+  "name": "YeetFile B2 Manager",
+  "description": "A management interface for your Backblaze B2 bucket 'yeetfile-storage', allowing you to list, upload, download, and delete files.",
+  "requestFramePermissions": []
+}
